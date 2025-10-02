@@ -1,0 +1,20 @@
+#include <stdio.h>
+
+int main(){
+	
+	int num, first, last, sum;
+	printf("Enter any number:");
+	scanf("%d", &num);
+	
+	last = num%10;
+	
+	
+	while(num>10){
+		num = num/10;
+	}
+	first = num;
+	
+	sum = first + last;
+	printf("The sum of first and last digit of the number is %d", sum);
+	
+}
